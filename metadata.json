@@ -1,0 +1,6 @@
+{
+  "name": "네이버 블로그 실시간 검색기",
+  "description": "키워드를 입력하면 실시간으로 네이버 블로그 탭을 검색하고, 상위 10개의 글 제목, 링크, 요약 내용, 작성일, 블로그명을 깔끔하게 조회 및 엑셀(XLSX) 파일로 다운로드할 수 있는 웹 애플리케이션입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
